@@ -4,8 +4,8 @@
 
 | Scorer | Precision@5 | MRR | Avg latency (ms) |
 |---|---|---|---|
-| BM25 | 0.600 | 1.000 | 0.044 |
-| TFIDF | 0.600 | 1.000 | 0.036 |
+| BM25 | 0.600 | 1.000 | 0.039 |
+| TFIDF | 0.600 | 1.000 | 0.032 |
 
 ## 2. Skip pointers vs naive intersection
 

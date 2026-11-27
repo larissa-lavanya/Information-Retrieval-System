@@ -1,6 +1,6 @@
 # Information Retrieval System (IRS)
 
-A small search engine in pure Python: Boolean queries with precedence and parentheses, phrase search, spelling suggestions, and BM25 / TF-IDF ranking. Every algorithm is implemented from scratch in its own module (no NLTK download needed) and marked in the code with a header comment (`ALGORITHM n - ...`) and inline `# <--` markers at the exact line where it runs.
+A small search engine in pure Python: Boolean queries with precedence and parentheses, phrase search, spelling suggestions, and BM25 / TF-IDF ranking. Every algorithm is implemented from scratch in its own module and marked in the code with a header comment (`ALGORITHM n - ...`) and inline `# <--` markers at the exact line where it runs.
 
 ## Where each algorithm lives
 
